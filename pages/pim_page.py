@@ -1,11 +1,14 @@
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support.wait import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
 from pages.base_page import BasePage
 
 class PimPage(BasePage):
     # Menü / sekmeler
     MENU_PIM   = (By.XPATH, "//span[normalize-space()='PIM']")
-    TAB_ADD    = (By.XPATH, "//a[contains(@href,'addEmployee')]")
-    TAB_LIST   = (By.XPATH, "//a[contains(@href,'viewEmployeeList')]")
+    TAB_ADD    = (By.XPATH, "//a[text()='Add Employee']")
+    TAB_LIST   = (By.XPATH, "//a[text()='Employee List']")
 
     # Add Employee formu
     FIRST_NAME = (By.NAME, "firstName")
@@ -19,6 +22,7 @@ class PimPage(BasePage):
     ROW_GROUP  = (By.XPATH, "//div[contains(@class,'orangehrm-container')]//div[@role='rowgroup']")
 
     def open_add_employee(self):
+
         self.click(self.MENU_PIM)
         self.click(self.TAB_ADD)
         self.wait_visible(self.FIRST_NAME)

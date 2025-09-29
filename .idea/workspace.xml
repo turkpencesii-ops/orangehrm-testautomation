@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7730ceeb-4a53-467a-b5a5-f6950bc2f0ac" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/pim_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/pim_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_add_and_search_employee.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_add_and_search_employee.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,7 +52,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python tests.Python tests in test_login.py">
+  <component name="RunManager" selected="Python tests.Python tests in test_add_and_search_employee.py">
     <configuration name="conftest" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="orangehrmpython-demo" />
       <option name="ENV_FILES" value="" />
@@ -132,8 +133,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests in test_login.py" />
         <item itemvalue="Python tests.Python tests in test_add_and_search_employee.py" />
+        <item itemvalue="Python tests.Python tests in test_login.py" />
         <item itemvalue="Python.conftest" />
         <item itemvalue="Python.login_page" />
       </list>
@@ -155,16 +156,27 @@
       <option name="presentableId" value="Default" />
       <updated>1758963075867</updated>
       <workItem from="1758963076877" duration="4000" />
-      <workItem from="1759053658643" duration="10095000" />
+      <workItem from="1759053658643" duration="16836000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/orangehrmpython_demo$login_page.coverage" NAME="login_page Coverage Results" MODIFIED="1759063630197" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/pages" />
-    <SUITE FILE_PATH="coverage/orangehrmpython_demo$.coverage" NAME=" Coverage Results" MODIFIED="1759068324294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/orangehrmpython_demo$.coverage" NAME=" Coverage Results" MODIFIED="1759113782189" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/orangehrmpython_demo$conftest.coverage" NAME="conftest Coverage Results" MODIFIED="1759065969676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests" />
   </component>
 </project>

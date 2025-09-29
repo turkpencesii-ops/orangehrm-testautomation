@@ -4,7 +4,7 @@ from pages.dashboard_page import DashboardPage
 from pages.pim_page import PimPage
 
 def test_add_and_search_employee(driver):
-    driver.get("https://opensource-demo.orangehrmlive.com/")
+    driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
     # Login
     LoginPage(driver).login("Admin", "admin123")
 
@@ -16,13 +16,14 @@ def test_add_and_search_employee(driver):
     pim.open_add_employee()
 
     suffix = time.strftime("%H%M%S")
-    first = "Burak{suffix}"
+    first = "Alper{suffix}"
     last = "Test"
 
     emp_id = pim.add_employee(first, last)
 
     # Listeye dön ve arama yap
     pim.open_employee_list()
+
     pim.search_by_employee_id(emp_id)
 
     # Doğrulama
